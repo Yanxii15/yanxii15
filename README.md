@@ -12,7 +12,7 @@
 
 Founder of NoorPaths. Free Islamic learning app, live on Google Play. Built solo with React, TypeScript and Postgres. Game Design student at DkIT
 
-🔭 &nbsp;I'm currently working on **A Duolingo-liek Islamic teaching app**  
+🔭 &nbsp;I'm currently working on **A Duolingo-like Islamic teaching app** & **A turn-based Roblox game based on LoTM**  
 😄 &nbsp;Pronouns: **he/him**
 
 ### 🛠️ Tech Stack
